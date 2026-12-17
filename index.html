@@ -2580,7 +2580,7 @@ function gGrid(){
   },CRAFT_DIFF[craft.diff||'средне'].gridShow));
 }
 /* ---------- Синхронизация с сервером Ростка ---------- */
-const DEFAULT_API_URL='https://topically-communal-oarfish.cloudpub.ru';
+const DEFAULT_API_URL='https://dimly-copious-waxwing.cloudpub.ru:443';
 let API_URL=DEFAULT_API_URL; try{ API_URL=(localStorage.getItem('rostok_api')||'').trim().replace(/\/+$/,'')||DEFAULT_API_URL; }catch(e){}
 function setApiUrl(u){ API_URL=(u||'').trim().replace(/\/+$/,''); localStorage.setItem('rostok_api',API_URL); }
 let pushTimer=null;
